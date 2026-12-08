@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="IPA Release Desk: upload to tray">
+  <defs>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="14" y1="9" x2="109" y2="119">
+      <stop stop-color="#4389F3"/>
+      <stop offset="1" stop-color="#1D55BC"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="7" width="114" height="114" rx="27" fill="url(#blue)" stroke="#245BB9" stroke-width="2"/>
+  <g fill="none" stroke="#FFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 55 64 37l18 18M64 37v36"/>
+    <path d="M34 72v14q0 9 9 9h42q9 0 9-9V72"/>
+  </g>
+</svg>
